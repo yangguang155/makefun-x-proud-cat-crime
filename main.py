@@ -49,6 +49,7 @@ def main():
     if size > SIZE_LIMIT:
         print(f"entry.png is {size} bytes, over the 1 MiB gate", file=sys.stderr)
         return 1
+    # Crown on, paw raised: the evidence is presented, not hidden.
     print(f"proud cat delivered: {target} ({size} bytes)")
     return 0
 
